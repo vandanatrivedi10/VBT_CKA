@@ -1,22 +1,19 @@
-apiVersion : apps/v1
-kind : Deployment
+apiVersion: apps/v1
+kind: Deployment
 
+metadata:
+  name: vbt-dep
 
-metadata :
- name :vbt-dep 
-
-spec : 
-    replicas : 4
-    selector : 
-        matchLabels:
-            app : vbt-app
-    template : 
-        metadata : 
-            labels :
-                app : vbt-app
-        spec : 
-            containers:
-             - name: vbt-container
-               image : nginx
-                        
-                        
+spec:
+  replicas: 4
+  selector:
+    matchLabels:
+      app: vbt-app
+  template:
+    metadata:
+      labels:
+        app: vbt-app
+    spec:
+      containers:
+        - name: vbt-container
+          image: nginx
